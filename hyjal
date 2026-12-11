@@ -1,0 +1,780 @@
+# WoW Forever: Hyjal Summit Raid Guide
+
+A complete guide to all 13 bosses in Hyjal Summit, organized by role and focused on encounter mechanics, positioning, interrupts, dispels, and damage priorities.
+
+## About This Guide
+
+This guide combines information from:
+- A full Hyjal Summit raid walkthrough.
+- Squishy's detailed Old Gloomlurker guide.
+- [Timesaver.gg: Hyjal Summit](https://timesaver.gg/guides/wow-forever/hyjal-summit), specifically the **What Hits Hardest** tables.
+
+### Legend
+
+- **CRITICAL:** A mechanic that can cause a raid wipe.
+- **IMPORTANT:** A mechanic requiring immediate attention.
+- **Tank Swap:** Tanks must switch aggro.
+- **Uncertain (*):** Mechanics that have not been fully confirmed.
+
+> **Damage statistics:** Percentages represent each ability's share of total damage taken in the analyzed raid logs. They do not represent the damage of individual hits. Results may vary between encounters and raid compositions.
+
+---
+
+# Boss 1: Bandalar *
+
+## Tank
+- Pick up Treant adds and stack them on the boss for AoE.
+- Face the boss away from the raid due to a possible frontal attack.
+- **Wild Slash:** Dangerous ability responsible for 9% of damage taken.
+- **Melee:** Accounts for 34% of damage taken and was the leading cause of death in the analyzed kills.
+
+## Healer
+- **Entangling Roots:** Dispel immediately.
+- **Thorns Aura:** Largest source of raid damage (38%). Prepare for sustained healing.
+- Heal players affected by Heaven's Wrath.
+
+## DPS
+- AoE Treant adds on the boss.
+- **CRITICAL - Heaven's Wrath:** Three random players receive a lightning debuff. Move away from the raid to avoid damaging nearby players.
+- Continue DPS on the boss.
+
+## What Hits Hardest
+
+| Ability | Damage Taken |
+|---|---:|
+| Thorns Aura | 38% |
+| Melee | 34% |
+| Heaven's Wrath | 16% |
+| Wild Slash | 9% |
+| Entangling Roots | Debuff |
+
+**Uncertainty:** Treant mechanics and the possible boss frontal attack are not fully confirmed.
+
+---
+
+# Boss 2: Old Gloomlurker
+
+**Recommended composition:** 2 tanks, 4–5 healers.
+
+## Tank
+- **Unnerving Mist:** Visibility and targeting range are reduced to approximately 20 yards.
+- Lead the raid through the mist to locate the boss.
+- **Fog Lurker:** Off-tank picks up this add. It has approximately the same health as the boss and only performs melee attacks.
+- **Mournful Blow:** Knocks the main tank backward.
+- **Besiege the Mist:** Summons an add somewhere in the fog.
+- **CRITICAL:** Keep the boss away from the Besiege the Mist add. The add heals 10% HP every second when too close to the boss.
+
+## Healer
+- Stay within approximately 20 yards of players to maintain healing range.
+- **Gruesome Wail:** Raidwide AoE every 18–20 seconds, dealing approximately 1,500 damage.
+- **Writhing Agony:** The Besiege the Mist add deals AoE damage every 2 seconds while alive.
+- Split healing assignments between tanks and raid if necessary.
+- Consider additional healers if raid damage is too high.
+
+## DPS
+- Move within approximately 20 yards to target enemies.
+- Enemy nameplates do not work. Use tab targeting or click enemy models.
+- **Besiege the Mist:** Watch for the add spawning somewhere in the fog.
+- **CRITICAL:** Immediately switch to the add and kill it.
+- Do not waste DPS on the Fog Lurker unless necessary.
+- Return to boss DPS after killing the priority add.
+
+## What Hits Hardest
+
+| Ability | Damage Taken |
+|---|---:|
+| Gruesome Wail | 45% |
+| Writhing Agony | 37% |
+| Melee | 16% |
+| Mournful Blow | <1% |
+
+**Key priority:** Kill Besiege the Mist adds immediately to reduce raidwide damage.
+
+---
+
+# Boss 3: Gharalis the Abyssal (Crocodile) *
+
+## Before Pull
+- Collect three pearls from the surrounding water and place them on the platforms to summon the boss.
+- Pearls appear to have approximately a 1-minute duration.
+- Fish in the water deal extremely high damage.
+- Use Hunter pets to distract fish while players collect pearls.
+- Collect pearls simultaneously to avoid running out of time.
+
+## Tank
+- Slowly kite the boss around the arena to avoid accumulating purple acid pools.
+- Avoid positioning the boss where players need to move.
+- **Vicious Bite:** Dangerous ability responsible for 7% of damage taken.
+- Possible tank swap mechanic.
+
+## Healer
+- **Boiling Scream:** Largest source of damage (55%). Prepare for heavy raid healing.
+- Heal through the unavoidable raidwide DoT.
+- The raidwide DoT cannot be dispelled.
+- **Reeking Miasma:** Players must remove this debuff themselves by entering the water.
+- **Rotting Spit:** Applies a debuff and accounts for 5% of damage taken.
+- **Piercing Wail:** Frequently applied debuff.
+
+## DPS
+- Avoid purple acid pools.
+- **Reeking Miasma:** Run into the water to remove the green debuff, then return.
+- Kill Gharalis to spawn Kathris.
+- **Kathris phase:** DPS Kathris to 40% HP to complete the encounter.
+- Kathris remains vulnerable for approximately 30 seconds.
+- If Kathris does not reach 40%, Gharalis revives at full health and the cycle repeats.
+- Save DPS cooldowns for Kathris if possible.
+
+## What Hits Hardest
+
+| Ability | Damage Taken |
+|---|---:|
+| Boiling Scream | 55% |
+| Melee | 18% |
+| Reeking Miasma | 15% |
+| Vicious Bite | 7% |
+| Rotting Spit | 5% |
+| Piercing Wail | Debuff |
+
+**Uncertainty:** A tank swap mechanic is suspected but has not been identified.
+
+---
+
+# Boss 4: Kathris the Haunted
+
+## Tank
+- **Shrouding Bolt:** Tank swap when the debuff is applied.
+- Keep the boss positioned so melee can attack from maximum melee range.
+
+## Healer
+- **Haunt:** Largest source of raid damage (37%). Prepare raid healing.
+- **Shriek:** If the interrupt fails, the raid gets silenced and cursed.
+- Decurse unaffected players if possible.
+- Prepare for massive raid damage if Soul Rip adds reach the boss or survive Soul Tether.
+- **Fractured Soul, Shadow Vent, and Tortured Mind:** Each accounts for approximately 12–13% of damage taken.
+
+## DPS
+- **CRITICAL - Shriek:** Interrupt every cast, approximately every 10–15 seconds.
+- **Soul Tether:** Boss channels for approximately 30 seconds.
+- Melee should stand at maximum melee range during Soul Tether to avoid being feared.
+- **Soul Rip:** Players receive a debuff that spawns ghost copies when it expires.
+- Affected players should move in the same direction and loosely group their ghosts away from the boss.
+- Move out of puddles created when ghosts spawn.
+- **CRITICAL:** Kill all ghosts before they reach Kathris or Soul Tether finishes.
+- Ghosts can be stunned but apparently cannot be slowed.
+- Ghost waves increase in size:
+  - First wave: 5 ghosts.
+  - Second wave: 8 ghosts.
+  - Third wave: Approximately 11–12 ghosts.
+- Prioritize AoE damage on ghosts.
+- Aim to kill Kathris before the third ghost wave.
+
+## What Hits Hardest
+
+| Ability | Damage Taken |
+|---|---:|
+| Haunt | 37% |
+| Fractured Soul | 13% |
+| Shadow Vent | 13% |
+| Tortured Mind | 12% |
+| Melee | 11% |
+| Shrouding Bolt | 5% |
+
+**Key priority:** Interrupt Shriek, kill ghosts, and prepare healing for Haunt.
+
+---
+
+# Boss 5: Anara Chillwind *
+
+## Tank
+- Position the boss along the inner ring of the arena.
+- Move counterclockwise around the room.
+- Move with the raid to dodge Starfall.
+
+## Healer
+- **Lunar Mark:** Dispel affected players quickly, but only after they move away from the raid.
+- Dispelling Lunar Mark creates a damaging star on the ground.
+- **Umbra Mark:** Dispel affected players after they move away from others.
+- Umbra Mark pulls nearby players toward the affected target.
+- **Singularity:** Largest source of damage (26%) and the leading cause of death in the analyzed long wipes.
+- **Lunar Cascade:** Second-largest source of damage (21%).
+- Heal through AoE damage during the boss's ultimate abilities.
+
+## DPS
+- Position ranged players along the outer ring.
+- **Lunar Mark:** Move to the outer edge before being dispelled.
+- Avoid stars created by dispels.
+- **Starfall:** Boss targets players' previous positions. Move together counterclockwise to avoid impacts.
+- **Umbra Mark:** Move away from the raid before being dispelled.
+- Avoid standing near Umbra Mark targets because of the pulling effect.
+- **Phase transition:** Boss teleports to the middle and performs an ultimate ability.
+  - Lunar phase: Three knockbacks.
+  - Umbra phase: Pulls players inward.
+
+## What Hits Hardest
+
+| Ability | Damage Taken |
+|---|---:|
+| Singularity | 26% |
+| Lunar Cascade | 21% |
+| Lunar Mark | 16% |
+| Melee | 14% |
+| Umbral Venting | 7% |
+| Lunar Venting | 5% |
+| Umbral Mark | 3% |
+| Starfall | 2% |
+
+**Important:** Starfall caused nine deaths in the three longest analyzed wipes despite accounting for only 2% of damage in the analyzed kill. Singularity caused 18 deaths.
+
+**Uncertainty:** The Umbra-phase ultimate was not experienced during the recorded kill. Its exact behavior remains unconfirmed.
+
+---
+
+# Boss 6: Elder Minderel *
+
+## Tank
+- Tank the two Huntresses separately.
+- Pick up smaller adds as they spawn.
+- **CRITICAL - Druid of the Claw:** Avoid tanking normally because it deals extremely high damage.
+- Use stun chains to control Druids of the Claw.
+- **Faerie Fire:** Possible tank swap mechanic.
+- Melee attacks account for 35% of damage taken.
+
+## Healer
+- **CRITICAL:** Heal the friendly bear NPC to full health.
+- Healing the bear removes Elder Minderel's shield, allowing DPS to attack.
+- **Moonfire:** Largest source of damage (41%) and responsible for both deaths in the analyzed kill.
+- Keep tanks alive while adds are active.
+
+## DPS
+- Focus one Huntress at a time.
+- **Lunar Beam:** Move away from the Huntress when the beam appears.
+- **Lunar Rage:** At 50% HP, the Huntress channels a dangerous ability. Move away and attack the other Huntress.
+- Kill both Huntresses.
+- Ranged DPS should kill enemies on the ice platforms.
+- **Druid of the Claw:** Immediately switch to it, chain stuns, and kill it before it can attack.
+- Continue killing adds after the friendly bear has been healed.
+- Once Elder Minderel becomes attackable, focus the boss while handling priority adds.
+- **Cyclone:** Boss faces the direction of the attack before casting. Move out of its path.
+
+## What Hits Hardest
+
+| Ability | Damage Taken |
+|---|---:|
+| Moonfire | 41% |
+| Melee | 35% |
+| Glaive | 9% |
+| Bloom | 4% |
+| Lucent Beam | 3% |
+| Debilitate | 3% |
+
+**Uncertainty:** The purpose of the enemies on the ice platforms is unknown. Faerie Fire may require a tank swap.
+
+---
+
+# Boss 7: Tracker Stillwind *
+
+## Tank
+- Keep the boss away from dangerous platform edges.
+- Avoid getting knocked off the platform.
+- Position the boss so the raid can remain relatively close.
+
+## Healer
+- **Serrated Barb:** Largest source of damage (35–40%). Prioritize healing affected players.
+- **Biting Chill:** Second-largest source of damage (23–25%).
+- Avoid Freezing Arrow traps.
+- Stay positioned to counter the wind knockback.
+
+## DPS
+- **Multi-Shot:** Boss faces a random player and casts a frontal cone. Move out immediately.
+- Stay relatively close to the boss to make dodging Multi-Shot easier.
+- **Freezing Arrow:** Avoid frost traps that freeze players.
+- Traps remain active throughout the fight.
+- **CRITICAL - Howling Wind:**
+  - Wind initially pushes players lightly.
+  - Run against the wind to reposition.
+  - Prepare for a much stronger knockback.
+  - Falling off the platform causes instant death.
+- Avoid being pushed through the entrance, which also causes instant death.
+- **Freezing Trap:** Despite accounting for only 5% of damage, it was the leading cause of death in the first analyzed kill.
+
+## What Hits Hardest
+
+| Ability | Damage Taken |
+|---|---:|
+| Serrated Barb | 35–40% |
+| Biting Chill | 23–25% |
+| Melee | 11–14% |
+| Burning Blade | 6–9% |
+| Multi-Shot | 5% |
+| Freezing Trap | 5% |
+| Chilling Blade | 4–6% |
+| Freezing Arrow | 2% |
+
+**Uncertainty:** Frost traps appear to reduce knockback distance. Using Free Action Potions to exploit this interaction has been suggested but not tested.
+
+---
+
+# Boss 8: Ancient of Decay *
+
+## Tank
+- Move the boss around the arena with the raid.
+- Preserve as much usable floor space as possible.
+- **Rotting Breath:** Accounts for 11% of damage taken.
+- **Putrid Strike:** Accounts for 10% of damage taken.
+- Possible tank swap mechanic involving a debuff.
+
+## Healer
+- **Mushroom Debuff:** Dispel players only after they move away from the raid.
+- Dispelling creates mushrooms at the player's location.
+- Avoid dispelling inside the melee group.
+- Players touching mushrooms receive additional debuffs, potentially creating more mushrooms.
+- **Mycosis:** Largest source of damage (46%). Also the most frequently applied debuff and a recorded cause of death.
+- **Spore Explosion:** Accounts for 7% of damage taken and has caused deaths.
+
+## DPS
+- **Mushroom Debuff:** Move away from the raid before being dispelled.
+- Never run through mushroom patches.
+- **CRITICAL - Putrefaction:** Move together as a raid to avoid mushrooms spawning at player locations.
+- Continue rotating around the room to preserve safe space.
+- Kill the boss before the arena becomes overcrowded with mushrooms.
+
+## What Hits Hardest
+
+| Ability | Damage Taken |
+|---|---:|
+| Mycosis | 46% |
+| Melee | 24% |
+| Rotting Breath | 11% |
+| Putrid Strike | 10% |
+| Spore Explosion | 7% |
+
+**Uncertainty:** A tank swap mechanic is suspected but has not been identified.
+
+---
+
+# Boss 9: Time-Lost Battalion *
+
+Three bosses are fought sequentially, with brief overlaps. Each boss becomes inactive at approximately 35% HP and later returns.
+
+## Tank
+- Assign tanks to the active bosses.
+- Off-tank picks up adds and stacks them for AoE.
+- Prepare to pick up the next boss when the current boss reaches approximately 40–50% HP.
+- **Demon Hunter:** Move the boss away from fire spawning underneath it.
+- **Basaltus:** Face the boss away from the raid to avoid Boulder Toss.
+- **Dragon:** Keep the boss positioned for DPS during its absorb shield.
+- When bosses reactivate, immediately pick them up because they retain their previous threat tables.
+- **Phasic Rend:** Accounts for 16% of damage taken.
+- **Chaotic Attack:** Accounts for 13% of damage taken.
+
+## Healer
+- **Demon Hunter:** Heal meteor damage during Metamorphosis.
+- **Basaltus:** Heal damage from Avalanche, which also knocks players upward.
+- **Dragon:** Heal heavy raidwide damage while the absorb shield is active.
+- Watch for players hit by the dragon's moving orbs.
+- Melee attacks account for 32% of total damage taken.
+
+## DPS
+
+### Demon Hunter
+- Avoid fire under the boss.
+- Spread loosely during Metamorphosis to reduce meteor splash damage.
+- AoE adds.
+
+### Basaltus
+- Avoid standing in front of the boss during Boulder Toss.
+- Avalanche causes raidwide damage and knockup.
+- AoE adds.
+
+### Dragon
+- **Bomb Debuff:** Affected player moves away from the raid.
+- The debuff creates a large puddle and launches the player upward.
+- **CRITICAL - Absorb Shield:** Immediately DPS the shield to stop pulsing raidwide damage.
+- Dodge incoming orbs.
+- AoE adds.
+
+### Boss Transitions
+- At approximately 40–50% HP, the next boss activates.
+- Continue focusing the previous boss until it becomes inactive at 35%.
+- After the third boss reaches its transition, the bosses return in sequence.
+- Kill each boss from 35% to 0%.
+
+## What Hits Hardest
+
+| Ability | Damage Taken |
+|---|---:|
+| Melee | 32% |
+| Phasic Rend | 16% |
+| Chaotic Attack | 13% |
+| Fel Fire + Fel Kindling | 10% |
+| Boulder Toss | 7% |
+| Prismatic Aegis + Arcane Bloom | 7% |
+| Avalanche Wave | 5% |
+
+**Uncertainty:** Metamorphosis appears to target random players with AoE meteors, but its exact behavior is not confirmed.
+
+---
+
+# Boss 10: Sylvestris Dusksong *
+
+## Tank
+- **Charged Shot:** Heavy tank hit. Use defensive cooldowns.
+- Tank the Griffin when it lands.
+- Be prepared for the combined phase when Sylvestris mounts the Griffin.
+
+## Healer
+- **Storm Leap:** Largest source of damage (24%).
+- **Ricochet:** Second-largest source of damage (20%).
+- **Lightning Aura:** Accounts for 12% of damage taken.
+- Dispel curses applied during the Griffin phase.
+- Watch for additional debuffs that may require healing rather than dispelling.
+
+## DPS
+- Initially focus Sylvestris while the Griffin flies around.
+- DoT classes may be able to damage the Griffin while airborne.
+- When the Griffin lands, switch DPS to it.
+- Sylvestris appears to take significantly reduced damage while the Griffin is active.
+- Griffin randomly charges players.
+- Both enemies share a health pool.
+- When Sylvestris mounts the Griffin, continue DPS while dealing with both sets of mechanics.
+
+## What Hits Hardest
+
+| Ability | Damage Taken |
+|---|---:|
+| Storm Leap | 24% |
+| Ricochet | 20% |
+| Shoot | 14% |
+| Lightning Aura | 12% |
+| Melee | 12% |
+| Rupture | 7% |
+| Charged Shot | 4% |
+
+**Uncertainty:**
+- Sylvestris may receive approximately 99% damage reduction during the Griffin phase.
+- Spreading may reduce Ricochet damage.
+- Some Griffin debuffs remain unidentified.
+
+---
+
+# Boss 11: Council of Thorns *
+
+**Recommended strategy:** Four tanks, one assigned to each boss.
+
+## Tank
+- Assign one tank to each of the four bosses.
+- Keep bosses separated to reduce raid damage.
+- **Melee:** Largest source of damage (43%). Leading cause of death in six of seven analyzed wipes.
+
+### Elder Cindarian
+- Tank far away from the main raid.
+- Keep most players outside Hurricane's 40-yard range.
+- Kite Treant adds rather than tanking them directly.
+
+### Feral Druid
+- Tank away from the other bosses.
+- Use Hunter Tranquilizing Shot to remove its enrage.
+
+### Restoration Druid
+- Interrupt every Tranquility cast.
+- Interrupt before the channel completes.
+
+### Lady Starsong
+- Tank separately.
+- Line-of-sight her casts where possible.
+
+## Healer
+- Assign dedicated healing to the isolated tanks.
+- Expect extremely high tank damage.
+- **Hurricane:** Accounts for 25% of damage taken and caused both deaths in the analyzed kill.
+- Keep the Elder Cindarian tank alive while avoiding Hurricane.
+- Ensure enough healing coverage for all four tanks.
+- **Mass Insect Swarm:** Accounts for 6% of damage taken but caused nine deaths in the longest analyzed wipe.
+
+## DPS
+- All bosses share a health pool.
+- Focus the designated primary DPS target.
+- **CRITICAL - Hurricane:** Stay more than 40 yards from Elder Cindarian whenever possible.
+- **Treants:** Help control adds with slows, roots, and stuns.
+- Hunters should use Tranquilizing Shot on the Feral Druid's enrage.
+- Interrupt Tranquility if assigned.
+- Prioritize survival and control over maximum DPS.
+
+## Recommended Positioning
+- Main raid and three bosses positioned up the entrance ramp.
+- Elder Cindarian tanked far away.
+- A small support group assists with add control near Cindarian.
+- Kite Treants indefinitely rather than killing them.
+
+## What Hits Hardest
+
+| Ability | Damage Taken |
+|---|---:|
+| Melee | 43% |
+| Hurricane | 25% |
+| Mass Insect Swarm | 6% |
+| Arcane Wrath | 6% |
+| Starsurge | 5% |
+| Sunfire | 4% |
+| Maul | 3% |
+
+**Uncertainty:** The full encounter is not completely understood. The intended Treant mechanic may involve dragging them through puddles to increase Arcane damage taken, but the recorded raid used a kiting strategy.
+
+---
+
+# Boss 12: Nythus the Dreambound *
+
+## Tank
+- **Breath of Decay:** Frontal attack that applies a tank debuff.
+- Face the boss away from the raid.
+- **Tank Swap:** Every two stacks of Breath of Decay.
+- Keep distance between the tank and other players to avoid Emerald Lightning chains.
+- Breath of Decay caused five deaths in one analyzed wipe.
+
+## Healer
+- **Rootbound Agony:** Largest source of damage (52%). Major healing priority.
+- **Crushing Brambles:** Accounts for 24% of damage taken and was the leading cause of death in the analyzed kill.
+- **Emerald Lightning:** Heal affected players. Damage increases with each chain.
+- Heal players trapped by Crushing Brambles.
+
+### Unstable Dream Phase
+- Raid takes heavy continuous AoE damage.
+- Healers have effectively infinite mana.
+- Use expensive, powerful healing abilities freely.
+- Consider bringing additional healers, as the fight appears to have no strict enrage timer.
+
+## DPS
+- **CRITICAL - Emerald Lightning:** Spread approximately 15 yards apart to prevent chaining.
+- **Crushing Brambles:** Immediately kill brambles trapping players.
+- Brambles can be stunned to interrupt their lethal cast.
+- Melee should avoid crossing between player groups during Emerald Lightning.
+- At 100 energy, the boss enters Unstable Dream.
+- Continue DPS and kill Brambles during this phase.
+
+### After Unstable Dream
+- Boss is stunned for approximately 10 seconds.
+- Boss takes 100% increased damage.
+- Use DPS cooldowns during this vulnerability window.
+- Continue freeing trapped players.
+
+## What Hits Hardest
+
+| Ability | Damage Taken |
+|---|---:|
+| Rootbound Agony | 52% |
+| Crushing Brambles | 24% |
+| Melee | 10% |
+| Emerald Lightning | 8% |
+| Breath of Decay | 4% |
+| Anguished Outburst | Not recorded in kill breakdown |
+
+**Important:** Emerald Lightning caused nine deaths in an early wipe despite accounting for only 8% of damage in the analyzed kill.
+
+**Uncertainty:** Unstable Dream occurred only once in the recorded fight. Whether this is intended is unknown. The exact Emerald Lightning chain distance is also uncertain.
+
+---
+
+# Boss 13: The Wild King (Valdrus Blackthorn) *
+
+**Three-phase encounter**
+- Phase 1: 100–60% HP
+- Phase 2: 60–45% HP
+- Phase 3: 45–0% HP
+
+## Tank
+
+### Phase 1: Animal Forms
+- **Dread Raven:** Tank swap on the bleed debuff.
+- **Rhino:** Be prepared for charges and Savage Slam.
+- Keep the boss positioned so players can handle each form's mechanics.
+- **Dire Laceration:** Accounts for 6% of damage taken but was the leading cause of death in the analyzed kill.
+
+### Phase 2: 60% HP
+- Continue handling the animal-form mechanics.
+- Position the boss to allow DPS to cleave Wild Spirits.
+
+### Phase 3: 45% HP
+- **CRITICAL - Chain Lightning:** The current tank is always the initial target.
+- Keep the tank separated from the rest of the raid.
+- Never allow Chain Lightning to bounce into the raid.
+- Shamans can use Grounding Totem to absorb Chain Lightning.
+
+## Healer
+
+### Phase 1
+- **Dreamfall:** Largest source of damage (69%). Prepare for sustained raid healing.
+- **Dread Raven:** Dispel fears where possible.
+- Shamans should use Tremor Totem.
+- Nature Resistance buffs may help mitigate damage.
+
+### Phase 2
+- Continue healing Phase 1 mechanics.
+- Watch for players fixated by Wild Spirits.
+- Keep players alive while they kite spirits.
+
+### Phase 3
+- Heavy continuous raid damage.
+- Dispel dangerous debuffs as quickly as possible.
+- Use healing cooldowns efficiently.
+- Manage mana carefully because this becomes a race against healer resources.
+- Shamans should rotate Grounding Totems to counter Chain Lightning.
+- **Malignancy:** Accounts for 5% of damage taken but caused six deaths in one wipe.
+
+## DPS
+
+### Phase 1: 100–60% HP
+
+#### Dread Raven
+- Periodically fears several players.
+- Use Tremor Totem or other fear removal.
+- Watch for the tank bleed.
+
+#### Rhino
+- Charges a random player.
+- **Savage Slam:** Move away from the boss to avoid heavy AoE damage.
+- Staying too close may also cause a stun.
+
+#### Spider
+- Approximately five players become trapped in webs.
+- Stack the raid before webs spawn.
+- Immediately AoE webs to free trapped players.
+- Trapped players cannot normally use abilities.
+- Save strong AoE cooldowns for later spider phases.
+
+### Phase 2: 60–45% HP
+- All previous animal mechanics continue.
+- **CRITICAL - Wild Spirits:** Wisps spawn and fixate random players.
+- If a spirit reaches its target, it explodes for potentially raid-wiping damage within approximately 20 yards.
+- Fixated players must kite spirits without getting hit.
+- Kite spirits through the boss to maximize cleave damage.
+- Immediately prioritize killing spirits.
+- During Dread Raven, maintain extra distance from spirits because fear can send players toward them.
+- During Spider, break webs immediately because trapped players may also be targeted by spirits.
+- Use strong AoE abilities, including Sapper Charges, to break webs quickly.
+
+### Phase 3: 45–0% HP
+- Boss enters Wild Form.
+- Animal transformations stop.
+- Fear continues periodically.
+- Rhino charges and Spider webs no longer occur.
+- Green damaging puddles spawn around the arena. Avoid them.
+- Wild Spirits continue spawning.
+- Kite spirits through the boss and kill them immediately.
+- **CRITICAL - Chain Lightning:** Stay away from the main tank to prevent deadly chains.
+- Maintain high boss DPS while handling spirits.
+- Kill the boss before healers run out of mana.
+
+## What Hits Hardest
+
+| Ability | Damage Taken |
+|---|---:|
+| Dreamfall | 69% |
+| Melee | 12% |
+| Dire Laceration | 6% |
+| Malignancy | 5% |
+| Cosmic Wrath | 3% |
+| Chain Lightning | 2% |
+| Detonate | <2% |
+
+**Important:** Low damage share does not mean low danger:
+- **Detonate:** Caused seven deaths in the first analyzed wipe.
+- **Chain Lightning:** Caused six deaths in one wipe.
+- **Malignancy:** Caused six deaths in one wipe.
+
+**Uncertainty:**
+- Savage Slam may have damage falloff.
+- The Phase 3 dispellable debuff may be poison.
+- Grounding Totem may also work against Cosmic Wrath in Phase 1.
+
+---
+
+# Quick Reference: Raid-Wipe Mechanics
+
+| Boss | Most Important Mechanic | Largest Damage Source |
+|---|---|---|
+| Bandalar | Heaven's Wrath: Move away from raid | Thorns Aura (38%) |
+| Old Gloomlurker | Kill Besiege the Mist adds; keep boss separated | Gruesome Wail (45%) |
+| Gharalis | Wash off green debuff in water; burst Kathris | Boiling Scream (55%) |
+| Kathris | Interrupt Shriek; kill Soul Rip ghosts | Haunt (37%) |
+| Anara Chillwind | Position before dispels; dodge Starfall | Singularity (26%) |
+| Elder Minderel | Heal friendly bear; stun Druids of the Claw | Moonfire (41%) |
+| Tracker Stillwind | Counter Howling Wind; avoid falling off | Serrated Barb (35–40%) |
+| Ancient of Decay | Drop mushrooms away; preserve floor space | Mycosis (46%) |
+| Time-Lost Battalion | Handle boss transitions; break dragon shield | Melee (32%) |
+| Sylvestris Dusksong | Swap DPS to Griffin when it lands | Storm Leap (24%) |
+| Council of Thorns | Separate bosses; interrupt Tranquility; control Treants | Melee (43%) |
+| Nythus the Dreambound | Spread for Emerald Lightning; kill Brambles | Rootbound Agony (52%) |
+| The Wild King | Kill Wild Spirits; prevent Chain Lightning bounces | Dreamfall (69%) |
+
+---
+
+# Role-Specific Priorities
+
+## Tanks
+
+| Boss | Priority |
+|---|---|
+| Bandalar | Control Treants and manage incoming melee damage |
+| Old Gloomlurker | Separate boss and adds; manage Mournful Blow |
+| Gharalis | Kite around acid pools; watch for tank debuffs |
+| Kathris | Swap on Shrouding Bolt |
+| Anara Chillwind | Move boss counterclockwise |
+| Elder Minderel | Separate Huntresses; control dangerous adds |
+| Tracker Stillwind | Avoid platform edges and knockbacks |
+| Ancient of Decay | Preserve floor space |
+| Time-Lost Battalion | Manage boss transitions and incoming adds |
+| Sylvestris Dusksong | Manage Charged Shot and Griffin |
+| Council of Thorns | Separate four bosses; manage heavy tank damage |
+| Nythus | Swap every two Breath of Decay stacks |
+| The Wild King | Swap on bleed; isolate Chain Lightning |
+
+## Healers
+
+| Boss | Priority |
+|---|---|
+| Bandalar | Thorns Aura; dispel roots |
+| Old Gloomlurker | Gruesome Wail and Writhing Agony |
+| Gharalis | Boiling Scream; raidwide DoT |
+| Kathris | Haunt; prevent Shriek |
+| Anara Chillwind | Safe dispels; Singularity |
+| Elder Minderel | Heal friendly bear; Moonfire |
+| Tracker Stillwind | Serrated Barb; Biting Chill |
+| Ancient of Decay | Safe mushroom dispels; Mycosis |
+| Time-Lost Battalion | Tank damage; dragon shield phase |
+| Sylvestris Dusksong | Storm Leap; Ricochet |
+| Council of Thorns | Heavy tank damage; Hurricane |
+| Nythus | Rootbound Agony; Unstable Dream |
+| The Wild King | Dreamfall; mana management |
+
+## DPS
+
+| Boss | Priority |
+|---|---|
+| Bandalar | AoE Treants; spread for Heaven's Wrath |
+| Old Gloomlurker | Kill Besiege the Mist adds immediately |
+| Gharalis | Cleanse Miasma in water; burst Kathris |
+| Kathris | Interrupt Shriek; kill ghosts |
+| Anara Chillwind | Move together; drop debuffs safely |
+| Elder Minderel | Kill Huntresses; stun Druids of the Claw |
+| Tracker Stillwind | Dodge Multi-Shot; counter wind |
+| Ancient of Decay | Preserve space; avoid mushrooms |
+| Time-Lost Battalion | Handle transitions; break absorb shield |
+| Sylvestris Dusksong | Switch to Griffin when active |
+| Council of Thorns | Control Treants; maintain boss DPS |
+| Nythus | Kill Brambles; spread for Lightning |
+| The Wild King | Kill Wild Spirits; break webs |
+
+---
+
+# Sources
+
+1. Original Hyjal Summit full-raid walkthrough transcript.
+2. Squishy's Old Gloomlurker guide transcript.
+3. [Timesaver.gg: Hyjal Summit Raid Guide](https://timesaver.gg/guides/wow-forever/hyjal-summit), specifically the "What Hits Hardest" tables.
+
+## Notes
+
+- Encounter mechanics are based on player experiences and may change following updates.
+- Damage percentages come from specific logged kills and should not be treated as universal averages.
+- Mechanics marked with an asterisk (*) contain unconfirmed information.
+- Some boss strategies may differ depending on raid composition, gear, and available abilities.
